@@ -15,6 +15,7 @@ class User {
    * User(String name, int age) {
    *   this.name = name;
    *   this.age = age;
+   * 
    * }
   */
 
@@ -33,3 +34,9 @@ class User {
 void main() {
   print(User('ngollo.dev', 25));
 }
+
+/** Quick Mental Model
+ * print(object) → calls toString()
+ * Default toString() → Instance of 'ClassName'
+ * Override toString() → meaningful output 
+*/
